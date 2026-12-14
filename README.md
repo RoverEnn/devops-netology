@@ -16,3 +16,5 @@ override.tf.json - файл с именем override.tf.json, для локал�
 .terraformrc - файл с именем .terraformrc, файл настроек командной строки Terraform
 terraform.rc - файл с именем terraform.rc, файл настроек командной строки Terraform
 Исправление в ветке fix
+
+Первое изменение через Visual Studio Code.
