@@ -18,3 +18,4 @@ terraform.rc - файл с именем terraform.rc, файл настроек 
 Исправление в ветке fix
 
 Первое изменение через Visual Studio Code.
+Второе изменение через Visual Studio Code.
