@@ -15,3 +15,4 @@ override.tf.json - файл с именем override.tf.json, для локал�
 .terraform.tfstate.lock.info - файл с именем .terraform.tfstate.lock.info. временный файл блокировки
 .terraformrc - файл с именем .terraformrc, файл настроек командной строки Terraform
 terraform.rc - файл с именем terraform.rc, файл настроек командной строки Terraform
+Исправление в ветке fix
